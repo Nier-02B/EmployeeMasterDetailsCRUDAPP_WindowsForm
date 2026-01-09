@@ -1,0 +1,44 @@
+Employee Master Details CRUD Application
+
+
+Project Description:
+
+Employee Master Details CRUD Application is a Windows Forms–based desktop application developed using C# and ADO.NET to manage employee and company master data. The system implements complete CRUD operations using SQL Server stored procedures and ADO.NET for secure and efficient database access.
+It also integrates Crystal Reports to generate structured, printable reports for enterprise-level data management.
+
+
+Programming Language:
+
+C#
+
+
+Application & Framework:
+
+
+
+Windows Forms (WinForms)
+
+
+
+Database:
+
+Microsoft SQL Server
+
+Stored Procedures
+
+
+Data Access:
+
+ADO.NET
+
+
+Reporting:
+
+Crystal Reports
+
+
+Development Tools:
+
+Visual Studio
+
+SQL Server Management Studio (SSMS)
